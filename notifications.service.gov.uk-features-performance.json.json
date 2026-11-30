@@ -1,19 +1,13 @@
 {
-  "average_percentage_under_10_seconds": 99.99787035030978,
+  "average_percentage_under_10_seconds": 99.99785372523236,
   "count_of_live_services_and_organisations": {
     "organisations": 1777,
-    "services": 13135
+    "services": 13140
   },
-  "email_notifications": 8130109121,
-  "letter_notifications": 108139131,
-  "live_service_count": 13135,
+  "email_notifications": 8131625377,
+  "letter_notifications": 108142278,
+  "live_service_count": 13140,
   "notifications_by_type": [
-    {
-      "date": "2026-11-22",
-      "emails": 1556533,
-      "letters": 5109,
-      "sms": 1567110
-    },
     {
       "date": "2026-11-23",
       "emails": 4161894,
@@ -49,6 +43,12 @@
       "emails": 2087030,
       "letters": 16015,
       "sms": 1012452
+    },
+    {
+      "date": "2026-11-29",
+      "emails": 1516256,
+      "letters": 3147,
+      "sms": 1020347
     }
   ],
   "organisations_using_notify": [
@@ -1605,7 +1605,7 @@
       "organisation_name": "Department for Culture, Media & Sport"
     },
     {
-      "count_of_live_services": 208,
+      "count_of_live_services": 209,
       "organisation_name": "Department for Education"
     },
     {
@@ -3765,7 +3765,7 @@
       "organisation_name": "Milton Keynes University Hospital NHS Foundation Trust"
     },
     {
-      "count_of_live_services": 1230,
+      "count_of_live_services": 1231,
       "organisation_name": "Ministry of Defence"
     },
     {
@@ -5509,7 +5509,7 @@
       "organisation_name": "Southend-on-Sea City Council"
     },
     {
-      "count_of_live_services": 57,
+      "count_of_live_services": 58,
       "organisation_name": "Southern Health and Social Care Trust"
     },
     {
@@ -5885,7 +5885,7 @@
       "organisation_name": "Swale Borough Council"
     },
     {
-      "count_of_live_services": 54,
+      "count_of_live_services": 55,
       "organisation_name": "Swansea Council"
     },
     {
@@ -6809,7 +6809,7 @@
       "organisation_name": "West Lothian Council"
     },
     {
-      "count_of_live_services": 3,
+      "count_of_live_services": 4,
       "organisation_name": "West Mercia Police"
     },
     {
@@ -7159,10 +7159,6 @@
   ],
   "processing_time": [
     {
-      "date": "2026-11-22",
-      "percentage_under_10_seconds": 99.99989041268029
-    },
-    {
       "date": "2026-11-23",
       "percentage_under_10_seconds": 99.99785665431648
     },
@@ -7185,8 +7181,12 @@
     {
       "date": "2026-11-28",
       "percentage_under_10_seconds": 99.99458917206758
+    },
+    {
+      "date": "2026-11-29",
+      "percentage_under_10_seconds": 99.99977403713835
     }
   ],
-  "sms_notifications": 5823397001,
-  "total_notifications": 14061645253
+  "sms_notifications": 5824417348,
+  "total_notifications": 14064185003
 }
