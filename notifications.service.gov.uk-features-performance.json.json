@@ -1,25 +1,13 @@
 {
-  "average_percentage_under_10_seconds": 99.99785372523236,
+  "average_percentage_under_10_seconds": 99.99801912966821,
   "count_of_live_services_and_organisations": {
-    "organisations": 1777,
-    "services": 13140
+    "organisations": 1779,
+    "services": 13154
   },
-  "email_notifications": 8131625377,
-  "letter_notifications": 108142278,
-  "live_service_count": 13140,
+  "email_notifications": 8141436058,
+  "letter_notifications": 108257429,
+  "live_service_count": 13154,
   "notifications_by_type": [
-    {
-      "date": "2026-11-23",
-      "emails": 4161894,
-      "letters": 95015,
-      "sms": 4330213
-    },
-    {
-      "date": "2026-11-24",
-      "emails": 4700816,
-      "letters": 105695,
-      "sms": 3965809
-    },
     {
       "date": "2026-11-25",
       "emails": 4534532,
@@ -49,6 +37,18 @@
       "emails": 1516256,
       "letters": 3147,
       "sms": 1020347
+    },
+    {
+      "date": "2026-11-30",
+      "emails": 4282392,
+      "letters": 43117,
+      "sms": 2427745
+    },
+    {
+      "date": "2026-12-01",
+      "emails": 5528289,
+      "letters": 72034,
+      "sms": 3556306
     }
   ],
   "organisations_using_notify": [
@@ -861,7 +861,7 @@
       "organisation_name": "Byron Hall Vaccination Centre"
     },
     {
-      "count_of_live_services": 193,
+      "count_of_live_services": 194,
       "organisation_name": "Cabinet Office"
     },
     {
@@ -933,7 +933,7 @@
       "organisation_name": "Camden Clinical Commissioning Group"
     },
     {
-      "count_of_live_services": 37,
+      "count_of_live_services": 38,
       "organisation_name": "Camden Council"
     },
     {
@@ -1785,7 +1785,7 @@
       "organisation_name": "Dudley Clinical Commissioning Group"
     },
     {
-      "count_of_live_services": 40,
+      "count_of_live_services": 41,
       "organisation_name": "Dudley Metropolitan Borough Council"
     },
     {
@@ -2239,6 +2239,10 @@
     {
       "count_of_live_services": 11,
       "organisation_name": "Fylde Borough Council"
+    },
+    {
+      "count_of_live_services": 1,
+      "organisation_name": "G85104_ICO_Messaging"
     },
     {
       "count_of_live_services": 14,
@@ -2989,7 +2993,7 @@
       "organisation_name": "Infected Blood Inquiry"
     },
     {
-      "count_of_live_services": 58,
+      "count_of_live_services": 57,
       "organisation_name": "Insolvency Service"
     },
     {
@@ -3051,6 +3055,10 @@
     {
       "count_of_live_services": 2,
       "organisation_name": "Judicial Appointments Commission"
+    },
+    {
+      "count_of_live_services": 1,
+      "organisation_name": "Judicial Office"
     },
     {
       "count_of_live_services": 1,
@@ -3205,7 +3213,7 @@
       "organisation_name": "Knole Academy"
     },
     {
-      "count_of_live_services": 31,
+      "count_of_live_services": 32,
       "organisation_name": "Knowsley Metropolitan Borough Council"
     },
     {
@@ -3249,7 +3257,7 @@
       "organisation_name": "Lancashire Constabulary"
     },
     {
-      "count_of_live_services": 24,
+      "count_of_live_services": 25,
       "organisation_name": "Lancashire County Council"
     },
     {
@@ -3765,7 +3773,7 @@
       "organisation_name": "Milton Keynes University Hospital NHS Foundation Trust"
     },
     {
-      "count_of_live_services": 1231,
+      "count_of_live_services": 1233,
       "organisation_name": "Ministry of Defence"
     },
     {
@@ -3909,7 +3917,7 @@
       "organisation_name": "Newark & Sherwood District Council"
     },
     {
-      "count_of_live_services": 62,
+      "count_of_live_services": 63,
       "organisation_name": "Newcastle City Council"
     },
     {
@@ -4653,7 +4661,7 @@
       "organisation_name": "Portsmouth Hospitals NHS Trust"
     },
     {
-      "count_of_live_services": 4,
+      "count_of_live_services": 5,
       "organisation_name": "Powys County Council"
     },
     {
@@ -5157,7 +5165,7 @@
       "organisation_name": "Scottish Funding Council"
     },
     {
-      "count_of_live_services": 38,
+      "count_of_live_services": 39,
       "organisation_name": "Scottish Government"
     },
     {
@@ -5345,7 +5353,7 @@
       "organisation_name": "South and City College Birmingham"
     },
     {
-      "count_of_live_services": 20,
+      "count_of_live_services": 21,
       "organisation_name": "South Ayrshire Council"
     },
     {
@@ -5385,7 +5393,7 @@
       "organisation_name": "South Eastern Regional College"
     },
     {
-      "count_of_live_services": 9,
+      "count_of_live_services": 10,
       "organisation_name": "South Gloucestershire Council"
     },
     {
@@ -6517,7 +6525,7 @@
       "organisation_name": "University Hospitals Of Morecambe Bay NHS Foundation Trust"
     },
     {
-      "count_of_live_services": 63,
+      "count_of_live_services": 64,
       "organisation_name": "University Hospitals of North Midlands"
     },
     {
@@ -7159,14 +7167,6 @@
   ],
   "processing_time": [
     {
-      "date": "2026-11-23",
-      "percentage_under_10_seconds": 99.99785665431648
-    },
-    {
-      "date": "2026-11-24",
-      "percentage_under_10_seconds": 99.9965665184796
-    },
-    {
       "date": "2026-11-25",
       "percentage_under_10_seconds": 99.99829303505683
     },
@@ -7185,8 +7185,16 @@
     {
       "date": "2026-11-29",
       "percentage_under_10_seconds": 99.99977403713835
+    },
+    {
+      "date": "2026-11-30",
+      "percentage_under_10_seconds": 99.997796067695
+    },
+    {
+      "date": "2026-12-01",
+      "percentage_under_10_seconds": 99.99778493615197
     }
   ],
-  "sms_notifications": 5824417348,
-  "total_notifications": 14064185003
+  "sms_notifications": 5830401399,
+  "total_notifications": 14080094886
 }
