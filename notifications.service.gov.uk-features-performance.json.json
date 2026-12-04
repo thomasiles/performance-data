@@ -1,19 +1,13 @@
 {
-  "average_percentage_under_10_seconds": 99.99810835829793,
+  "average_percentage_under_10_seconds": 99.99799478538826,
   "count_of_live_services_and_organisations": {
-    "organisations": 1780,
-    "services": 13164
+    "organisations": 1781,
+    "services": 13177
   },
-  "email_notifications": 8146133014,
-  "letter_notifications": 108379954,
-  "live_service_count": 13164,
+  "email_notifications": 8150974268,
+  "letter_notifications": 108524869,
+  "live_service_count": 13177,
   "notifications_by_type": [
-    {
-      "date": "2026-11-26",
-      "emails": 4757197,
-      "letters": 71560,
-      "sms": 3781745
-    },
     {
       "date": "2026-11-27",
       "emails": 3642659,
@@ -49,6 +43,12 @@
       "emails": 4696956,
       "letters": 122525,
       "sms": 9124354
+    },
+    {
+      "date": "2026-12-03",
+      "emails": 4841254,
+      "letters": 144915,
+      "sms": 8900180
     }
   ],
   "organisations_using_notify": [
@@ -881,7 +881,7 @@
       "organisation_name": "Calderdale and Huddersfield NHS Foundation Trust"
     },
     {
-      "count_of_live_services": 27,
+      "count_of_live_services": 28,
       "organisation_name": "Calderdale Council"
     },
     {
@@ -1147,6 +1147,10 @@
     {
       "count_of_live_services": 12,
       "organisation_name": "Chichester District Council"
+    },
+    {
+      "count_of_live_services": 1,
+      "organisation_name": "Chiddingfold Parish Council"
     },
     {
       "count_of_live_services": 1,
@@ -1421,6 +1425,10 @@
       "organisation_name": "Council of the Isles of Scilly"
     },
     {
+      "count_of_live_services": 1,
+      "organisation_name": "Countesthorpe Academy"
+    },
+    {
       "count_of_live_services": 5,
       "organisation_name": "County Durham and Darlington Fire and Rescue Service"
     },
@@ -1605,7 +1613,7 @@
       "organisation_name": "Department for Culture, Media & Sport"
     },
     {
-      "count_of_live_services": 209,
+      "count_of_live_services": 210,
       "organisation_name": "Department for Education"
     },
     {
@@ -1737,7 +1745,7 @@
       "organisation_name": "Doncaster Metropolitan Borough Council"
     },
     {
-      "count_of_live_services": 56,
+      "count_of_live_services": 57,
       "organisation_name": "Dorset County Council"
     },
     {
@@ -1869,7 +1877,7 @@
       "organisation_name": "East Leicestershire and Rutland Clinical Commissioning Group"
     },
     {
-      "count_of_live_services": 6,
+      "count_of_live_services": 7,
       "organisation_name": "East Lothian Council"
     },
     {
@@ -1905,7 +1913,7 @@
       "organisation_name": "East Suffolk and North Essex NHS Foundation Trust"
     },
     {
-      "count_of_live_services": 11,
+      "count_of_live_services": 12,
       "organisation_name": "East Suffolk Council"
     },
     {
@@ -2329,7 +2337,7 @@
       "organisation_name": "Gloucestershire Constabulary"
     },
     {
-      "count_of_live_services": 10,
+      "count_of_live_services": 11,
       "organisation_name": "Gloucestershire County Council"
     },
     {
@@ -2865,7 +2873,7 @@
       "organisation_name": "Holyport College"
     },
     {
-      "count_of_live_services": 809,
+      "count_of_live_services": 811,
       "organisation_name": "Home Office"
     },
     {
@@ -3085,7 +3093,7 @@
       "organisation_name": "Kensington Group Practice"
     },
     {
-      "count_of_live_services": 15,
+      "count_of_live_services": 16,
       "organisation_name": "Kent and Medway NHS and Social Care Partnership Trust"
     },
     {
@@ -3773,7 +3781,7 @@
       "organisation_name": "Milton Keynes University Hospital NHS Foundation Trust"
     },
     {
-      "count_of_live_services": 1234,
+      "count_of_live_services": 1235,
       "organisation_name": "Ministry of Defence"
     },
     {
@@ -4161,7 +4169,7 @@
       "organisation_name": "North Lanarkshire Council"
     },
     {
-      "count_of_live_services": 51,
+      "count_of_live_services": 52,
       "organisation_name": "North Lincolnshire Council"
     },
     {
@@ -5047,10 +5055,6 @@
     {
       "count_of_live_services": 3,
       "organisation_name": "Rutland County Council"
-    },
-    {
-      "count_of_live_services": 1,
-      "organisation_name": "Ryan's Test Org"
     },
     {
       "count_of_live_services": 2,
@@ -6277,7 +6281,7 @@
       "organisation_name": "The Royal Borough of Windsor and Maidenhead"
     },
     {
-      "count_of_live_services": 1,
+      "count_of_live_services": 2,
       "organisation_name": "The Royal Marsden NHS Foundation Trust"
     },
     {
@@ -7171,10 +7175,6 @@
   ],
   "processing_time": [
     {
-      "date": "2026-11-26",
-      "percentage_under_10_seconds": 99.9995356729843
-    },
-    {
       "date": "2026-11-27",
       "percentage_under_10_seconds": 99.99836098658339
     },
@@ -7197,8 +7197,12 @@
     {
       "date": "2026-12-02",
       "percentage_under_10_seconds": 99.99891763546492
+    },
+    {
+      "date": "2026-12-03",
+      "percentage_under_10_seconds": 99.99874066261658
     }
   ],
-  "sms_notifications": 5839525753,
-  "total_notifications": 14094038721
+  "sms_notifications": 5848425933,
+  "total_notifications": 14107925070
 }
