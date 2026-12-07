@@ -1,19 +1,13 @@
 {
-  "average_percentage_under_10_seconds": 99.99764125508545,
+  "average_percentage_under_10_seconds": 99.99765307738399,
   "count_of_live_services_and_organisations": {
-    "organisations": 1781,
-    "services": 13180
+    "organisations": 1782,
+    "services": 13195
   },
-  "email_notifications": 8157358591,
-  "letter_notifications": 108624767,
-  "live_service_count": 13180,
+  "email_notifications": 8158711760,
+  "letter_notifications": 108629721,
+  "live_service_count": 13195,
   "notifications_by_type": [
-    {
-      "date": "2026-11-29",
-      "emails": 1516256,
-      "letters": 3147,
-      "sms": 1020347
-    },
     {
       "date": "2026-11-30",
       "emails": 4282392,
@@ -49,6 +43,12 @@
       "emails": 2007692,
       "letters": 15522,
       "sms": 1250326
+    },
+    {
+      "date": "2026-12-06",
+      "emails": 1353169,
+      "letters": 4954,
+      "sms": 1487536
     }
   ],
   "organisations_using_notify": [
@@ -509,7 +509,7 @@
       "organisation_name": "Birmingham Children's Trust"
     },
     {
-      "count_of_live_services": 35,
+      "count_of_live_services": 36,
       "organisation_name": "Birmingham City Council"
     },
     {
@@ -1629,7 +1629,7 @@
       "organisation_name": "Department for Infrastructure (Northern Ireland)"
     },
     {
-      "count_of_live_services": 142,
+      "count_of_live_services": 143,
       "organisation_name": "Department for Science, Innovation & Technology"
     },
     {
@@ -1669,7 +1669,7 @@
       "organisation_name": "Department of Justice (Northern Ireland)"
     },
     {
-      "count_of_live_services": 19,
+      "count_of_live_services": 20,
       "organisation_name": "Derby City Council"
     },
     {
@@ -2873,7 +2873,7 @@
       "organisation_name": "Holyport College"
     },
     {
-      "count_of_live_services": 811,
+      "count_of_live_services": 812,
       "organisation_name": "Home Office"
     },
     {
@@ -3781,7 +3781,7 @@
       "organisation_name": "Milton Keynes University Hospital NHS Foundation Trust"
     },
     {
-      "count_of_live_services": 1235,
+      "count_of_live_services": 1238,
       "organisation_name": "Ministry of Defence"
     },
     {
@@ -4005,7 +4005,7 @@
       "organisation_name": "NHS Forth Valley"
     },
     {
-      "count_of_live_services": 11,
+      "count_of_live_services": 12,
       "organisation_name": "NHS Greater Glasgow and Clyde"
     },
     {
@@ -4313,7 +4313,7 @@
       "organisation_name": "Nottingham City Clinical Commissioning Group"
     },
     {
-      "count_of_live_services": 52,
+      "count_of_live_services": 57,
       "organisation_name": "Nottingham City Council"
     },
     {
@@ -4361,7 +4361,7 @@
       "organisation_name": "Oakwood Surgery"
     },
     {
-      "count_of_live_services": 70,
+      "count_of_live_services": 71,
       "organisation_name": "Office for National Statistics"
     },
     {
@@ -4393,7 +4393,7 @@
       "organisation_name": "Office of the Small Business Commissioner  (OSBC)"
     },
     {
-      "count_of_live_services": 18,
+      "count_of_live_services": 19,
       "organisation_name": "Ofgem"
     },
     {
@@ -5921,7 +5921,7 @@
       "organisation_name": "Swindon Borough Council"
     },
     {
-      "count_of_live_services": 2,
+      "count_of_live_services": 1,
       "organisation_name": "SXT Health CIC"
     },
     {
@@ -6411,6 +6411,10 @@
     {
       "count_of_live_services": 1,
       "organisation_name": "Trinity School Sevenoaks"
+    },
+    {
+      "count_of_live_services": 1,
+      "organisation_name": "Trumps Green Infant School"
     },
     {
       "count_of_live_services": 3,
@@ -7175,10 +7179,6 @@
   ],
   "processing_time": [
     {
-      "date": "2026-11-29",
-      "percentage_under_10_seconds": 99.99977403713835
-    },
-    {
       "date": "2026-11-30",
       "percentage_under_10_seconds": 99.997796067695
     },
@@ -7201,8 +7201,12 @@
     {
       "date": "2026-12-05",
       "percentage_under_10_seconds": 99.9978774310048
+    },
+    {
+      "date": "2026-12-06",
+      "percentage_under_10_seconds": 99.99985679322803
     }
   ],
-  "sms_notifications": 5853139006,
-  "total_notifications": 14119122364
+  "sms_notifications": 5854626542,
+  "total_notifications": 14121968023
 }
