@@ -1,19 +1,13 @@
 {
-  "average_percentage_under_10_seconds": 99.99765307738399,
+  "average_percentage_under_10_seconds": 99.9977919020762,
   "count_of_live_services_and_organisations": {
     "organisations": 1782,
-    "services": 13195
+    "services": 13208
   },
-  "email_notifications": 8158711760,
-  "letter_notifications": 108629721,
-  "live_service_count": 13195,
+  "email_notifications": 8163083561,
+  "letter_notifications": 108712259,
+  "live_service_count": 13208,
   "notifications_by_type": [
-    {
-      "date": "2026-11-30",
-      "emails": 4282392,
-      "letters": 43117,
-      "sms": 2427745
-    },
     {
       "date": "2026-12-01",
       "emails": 5528289,
@@ -49,6 +43,12 @@
       "emails": 1353169,
       "letters": 4954,
       "sms": 1487536
+    },
+    {
+      "date": "2026-12-07",
+      "emails": 4371801,
+      "letters": 82538,
+      "sms": 4367024
     }
   ],
   "organisations_using_notify": [
@@ -1477,7 +1477,7 @@
       "organisation_name": "Crewe Engineering and Design UTC"
     },
     {
-      "count_of_live_services": 2,
+      "count_of_live_services": 3,
       "organisation_name": "Criminal Injuries Compensation Authority"
     },
     {
@@ -1637,7 +1637,7 @@
       "organisation_name": "Department for the Economy (Northern Ireland)"
     },
     {
-      "count_of_live_services": 71,
+      "count_of_live_services": 72,
       "organisation_name": "Department for Transport"
     },
     {
@@ -2037,7 +2037,7 @@
       "organisation_name": "Enfield London Borough Council"
     },
     {
-      "count_of_live_services": 133,
+      "count_of_live_services": 134,
       "organisation_name": "Environment Agency"
     },
     {
@@ -2513,7 +2513,7 @@
       "organisation_name": "Gwynedd Council"
     },
     {
-      "count_of_live_services": 63,
+      "count_of_live_services": 65,
       "organisation_name": "Hackney Council"
     },
     {
@@ -2689,7 +2689,7 @@
       "organisation_name": "Health Research Authority"
     },
     {
-      "count_of_live_services": 7,
+      "count_of_live_services": 8,
       "organisation_name": "Heartwood Learning Trust"
     },
     {
@@ -2873,7 +2873,7 @@
       "organisation_name": "Holyport College"
     },
     {
-      "count_of_live_services": 812,
+      "count_of_live_services": 813,
       "organisation_name": "Home Office"
     },
     {
@@ -3566,10 +3566,6 @@
     },
     {
       "count_of_live_services": 1,
-      "organisation_name": "Manor CE Academy"
-    },
-    {
-      "count_of_live_services": 1,
       "organisation_name": "Manor Health Centre"
     },
     {
@@ -3781,7 +3777,7 @@
       "organisation_name": "Milton Keynes University Hospital NHS Foundation Trust"
     },
     {
-      "count_of_live_services": 1238,
+      "count_of_live_services": 1239,
       "organisation_name": "Ministry of Defence"
     },
     {
@@ -4041,7 +4037,7 @@
       "organisation_name": "NHS North of England Commissioning Support Unit"
     },
     {
-      "count_of_live_services": 42,
+      "count_of_live_services": 43,
       "organisation_name": "NHS Notify"
     },
     {
@@ -4161,7 +4157,7 @@
       "organisation_name": "North Hertfordshire District Council"
     },
     {
-      "count_of_live_services": 4,
+      "count_of_live_services": 5,
       "organisation_name": "North Kesteven District Council"
     },
     {
@@ -4637,6 +4633,10 @@
       "organisation_name": "Plymouth City Council"
     },
     {
+      "count_of_live_services": 1,
+      "organisation_name": "Police Ombudsman for Northern Ireland"
+    },
+    {
       "count_of_live_services": 3,
       "organisation_name": "Police Service of Northern Ireland"
     },
@@ -4741,7 +4741,7 @@
       "organisation_name": "Public Sector Partnership Services Limited"
     },
     {
-      "count_of_live_services": 1,
+      "count_of_live_services": 2,
       "organisation_name": "Public Services Delivery Scotland"
     },
     {
@@ -5829,7 +5829,7 @@
       "organisation_name": "Strode College"
     },
     {
-      "count_of_live_services": 11,
+      "count_of_live_services": 12,
       "organisation_name": "Stroud District Council"
     },
     {
@@ -6693,7 +6693,7 @@
       "organisation_name": "Warwickshire County Council"
     },
     {
-      "count_of_live_services": 2,
+      "count_of_live_services": 3,
       "organisation_name": "Warwickshire Police"
     },
     {
@@ -7179,10 +7179,6 @@
   ],
   "processing_time": [
     {
-      "date": "2026-11-30",
-      "percentage_under_10_seconds": 99.997796067695
-    },
-    {
       "date": "2026-12-01",
       "percentage_under_10_seconds": 99.99778493615197
     },
@@ -7205,8 +7201,12 @@
     {
       "date": "2026-12-06",
       "percentage_under_10_seconds": 99.99985679322803
+    },
+    {
+      "date": "2026-12-07",
+      "percentage_under_10_seconds": 99.99876784054051
     }
   ],
-  "sms_notifications": 5854626542,
-  "total_notifications": 14121968023
+  "sms_notifications": 5858993566,
+  "total_notifications": 14130789386
 }
