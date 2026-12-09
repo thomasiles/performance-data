@@ -1,19 +1,13 @@
 {
-  "average_percentage_under_10_seconds": 99.9977919020762,
+  "average_percentage_under_10_seconds": 99.9977562218367,
   "count_of_live_services_and_organisations": {
-    "organisations": 1782,
-    "services": 13208
+    "organisations": 1783,
+    "services": 13214
   },
-  "email_notifications": 8163083561,
-  "letter_notifications": 108712259,
-  "live_service_count": 13208,
+  "email_notifications": 8168183131,
+  "letter_notifications": 108778370,
+  "live_service_count": 13214,
   "notifications_by_type": [
-    {
-      "date": "2026-12-01",
-      "emails": 5528289,
-      "letters": 72034,
-      "sms": 3556306
-    },
     {
       "date": "2026-12-02",
       "emails": 4696956,
@@ -49,6 +43,12 @@
       "emails": 4371801,
       "letters": 82538,
       "sms": 4367024
+    },
+    {
+      "date": "2026-12-08",
+      "emails": 5099570,
+      "letters": 66111,
+      "sms": 4230582
     }
   ],
   "organisations_using_notify": [
@@ -721,7 +721,7 @@
       "organisation_name": "Brighter Birkenhead Primary Care Network"
     },
     {
-      "count_of_live_services": 27,
+      "count_of_live_services": 28,
       "organisation_name": "Brighton & Hove City Council"
     },
     {
@@ -3777,11 +3777,11 @@
       "organisation_name": "Milton Keynes University Hospital NHS Foundation Trust"
     },
     {
-      "count_of_live_services": 1239,
+      "count_of_live_services": 1242,
       "organisation_name": "Ministry of Defence"
     },
     {
-      "count_of_live_services": 85,
+      "count_of_live_services": 86,
       "organisation_name": "Ministry of Housing, Communities and Local Government"
     },
     {
@@ -7129,6 +7129,10 @@
       "organisation_name": "Wye Valley NHS Trust"
     },
     {
+      "count_of_live_services": 1,
+      "organisation_name": "Wyedean School"
+    },
+    {
       "count_of_live_services": 5,
       "organisation_name": "Wyre Council"
     },
@@ -7179,10 +7183,6 @@
   ],
   "processing_time": [
     {
-      "date": "2026-12-01",
-      "percentage_under_10_seconds": 99.99778493615197
-    },
-    {
       "date": "2026-12-02",
       "percentage_under_10_seconds": 99.99891763546492
     },
@@ -7205,8 +7205,12 @@
     {
       "date": "2026-12-07",
       "percentage_under_10_seconds": 99.99876784054051
+    },
+    {
+      "date": "2026-12-08",
+      "percentage_under_10_seconds": 99.99753517447544
     }
   ],
-  "sms_notifications": 5858993566,
-  "total_notifications": 14130789386
+  "sms_notifications": 5863224148,
+  "total_notifications": 14140185649
 }
