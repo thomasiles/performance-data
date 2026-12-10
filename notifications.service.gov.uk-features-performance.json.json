@@ -1,19 +1,13 @@
 {
-  "average_percentage_under_10_seconds": 99.9977562218367,
+  "average_percentage_under_10_seconds": 99.99770388482527,
   "count_of_live_services_and_organisations": {
     "organisations": 1783,
-    "services": 13214
+    "services": 13222
   },
-  "email_notifications": 8168183131,
-  "letter_notifications": 108778370,
-  "live_service_count": 13214,
+  "email_notifications": 8173346940,
+  "letter_notifications": 108845670,
+  "live_service_count": 13222,
   "notifications_by_type": [
-    {
-      "date": "2026-12-02",
-      "emails": 4696956,
-      "letters": 122525,
-      "sms": 9124354
-    },
     {
       "date": "2026-12-03",
       "emails": 4841254,
@@ -49,6 +43,12 @@
       "emails": 5099570,
       "letters": 66111,
       "sms": 4230582
+    },
+    {
+      "date": "2026-12-09",
+      "emails": 5163809,
+      "letters": 67300,
+      "sms": 4207871
     }
   ],
   "organisations_using_notify": [
@@ -1133,7 +1133,7 @@
       "organisation_name": "Chessbrook ESC"
     },
     {
-      "count_of_live_services": 4,
+      "count_of_live_services": 5,
       "organisation_name": "Chesterfield Borough Council"
     },
     {
@@ -1861,7 +1861,7 @@
       "organisation_name": "East Herts District Council"
     },
     {
-      "count_of_live_services": 4,
+      "count_of_live_services": 5,
       "organisation_name": "East Kent Hospitals University NHS Foundation Trust"
     },
     {
@@ -2373,7 +2373,7 @@
       "organisation_name": "GOV.UK Email"
     },
     {
-      "count_of_live_services": 8,
+      "count_of_live_services": 9,
       "organisation_name": "Government Commercial Agency"
     },
     {
@@ -3769,7 +3769,7 @@
       "organisation_name": "Millway Medical Practice"
     },
     {
-      "count_of_live_services": 39,
+      "count_of_live_services": 40,
       "organisation_name": "Milton Keynes City Council"
     },
     {
@@ -3857,7 +3857,7 @@
       "organisation_name": "National Highways"
     },
     {
-      "count_of_live_services": 6,
+      "count_of_live_services": 7,
       "organisation_name": "National Infrastructure and Service Transformation Authority"
     },
     {
@@ -4101,7 +4101,7 @@
       "organisation_name": "Norfolk Police"
     },
     {
-      "count_of_live_services": 25,
+      "count_of_live_services": 26,
       "organisation_name": "North Ayrshire Council"
     },
     {
@@ -5329,7 +5329,7 @@
       "organisation_name": "Solway"
     },
     {
-      "count_of_live_services": 22,
+      "count_of_live_services": 23,
       "organisation_name": "Somerset County Council"
     },
     {
@@ -6537,7 +6537,7 @@
       "organisation_name": "University Hospitals Of Morecambe Bay NHS Foundation Trust"
     },
     {
-      "count_of_live_services": 64,
+      "count_of_live_services": 65,
       "organisation_name": "University Hospitals of North Midlands"
     },
     {
@@ -7183,10 +7183,6 @@
   ],
   "processing_time": [
     {
-      "date": "2026-12-02",
-      "percentage_under_10_seconds": 99.99891763546492
-    },
-    {
       "date": "2026-12-03",
       "percentage_under_10_seconds": 99.99874066261658
     },
@@ -7209,8 +7205,12 @@
     {
       "date": "2026-12-08",
       "percentage_under_10_seconds": 99.99753517447544
+    },
+    {
+      "date": "2026-12-09",
+      "percentage_under_10_seconds": 99.99855127638489
     }
   ],
-  "sms_notifications": 5863224148,
-  "total_notifications": 14140185649
+  "sms_notifications": 5867432019,
+  "total_notifications": 14149624629
 }
