@@ -1,25 +1,13 @@
 {
-  "average_percentage_under_10_seconds": 99.99856720105312,
+  "average_percentage_under_10_seconds": 99.99851462285835,
   "count_of_live_services_and_organisations": {
-    "organisations": 1783,
-    "services": 13223
+    "organisations": 1784,
+    "services": 13228
   },
-  "email_notifications": 8184657073,
-  "letter_notifications": 108972389,
-  "live_service_count": 13223,
+  "email_notifications": 8185951315,
+  "letter_notifications": 108976618,
+  "live_service_count": 13228,
   "notifications_by_type": [
-    {
-      "date": "2026-12-06",
-      "emails": 1353169,
-      "letters": 4954,
-      "sms": 1487536
-    },
-    {
-      "date": "2026-12-07",
-      "emails": 4371801,
-      "letters": 82538,
-      "sms": 4367024
-    },
     {
       "date": "2026-12-08",
       "emails": 5099570,
@@ -49,6 +37,18 @@
       "emails": 2094126,
       "letters": 15352,
       "sms": 1342932
+    },
+    {
+      "date": "2026-12-13",
+      "emails": 1294242,
+      "letters": 4229,
+      "sms": 1472278
+    },
+    {
+      "date": "2026-12-14",
+      "emails": 0,
+      "letters": 0,
+      "sms": 413984
     }
   ],
   "organisations_using_notify": [
@@ -2337,7 +2337,7 @@
       "organisation_name": "Gloucestershire Constabulary"
     },
     {
-      "count_of_live_services": 11,
+      "count_of_live_services": 12,
       "organisation_name": "Gloucestershire County Council"
     },
     {
@@ -2873,7 +2873,7 @@
       "organisation_name": "Holyport College"
     },
     {
-      "count_of_live_services": 813,
+      "count_of_live_services": 814,
       "organisation_name": "Home Office"
     },
     {
@@ -2919,6 +2919,10 @@
     {
       "count_of_live_services": 29,
       "organisation_name": "Hounslow London Borough Council"
+    },
+    {
+      "count_of_live_services": 1,
+      "organisation_name": "Housing Ombudsman Service"
     },
     {
       "count_of_live_services": 1,
@@ -4309,7 +4313,7 @@
       "organisation_name": "Nottingham City Clinical Commissioning Group"
     },
     {
-      "count_of_live_services": 57,
+      "count_of_live_services": 58,
       "organisation_name": "Nottingham City Council"
     },
     {
@@ -5989,7 +5993,7 @@
       "organisation_name": "Tendring District Council"
     },
     {
-      "count_of_live_services": 5,
+      "count_of_live_services": 6,
       "organisation_name": "Test Valley Borough Council"
     },
     {
@@ -7183,14 +7187,6 @@
   ],
   "processing_time": [
     {
-      "date": "2026-12-06",
-      "percentage_under_10_seconds": 99.99985679322803
-    },
-    {
-      "date": "2026-12-07",
-      "percentage_under_10_seconds": 99.99876784054051
-    },
-    {
       "date": "2026-12-08",
       "percentage_under_10_seconds": 99.99753517447544
     },
@@ -7209,8 +7205,12 @@
     {
       "date": "2026-12-12",
       "percentage_under_10_seconds": 99.99783847818541
+    },
+    {
+      "date": "2026-12-13",
+      "percentage_under_10_seconds": 99.99974196354682
     }
   ],
-  "sms_notifications": 5875893622,
-  "total_notifications": 14169523084
+  "sms_notifications": 5877779514,
+  "total_notifications": 14172707447
 }
