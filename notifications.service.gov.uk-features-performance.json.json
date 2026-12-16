@@ -1,19 +1,13 @@
 {
-  "average_percentage_under_10_seconds": 99.99851462285835,
+  "average_percentage_under_10_seconds": 99.99870028381132,
   "count_of_live_services_and_organisations": {
     "organisations": 1784,
-    "services": 13228
+    "services": 13232
   },
-  "email_notifications": 8185951315,
-  "letter_notifications": 108976618,
-  "live_service_count": 13228,
+  "email_notifications": 8194914836,
+  "letter_notifications": 109155728,
+  "live_service_count": 13232,
   "notifications_by_type": [
-    {
-      "date": "2026-12-08",
-      "emails": 5099570,
-      "letters": 66111,
-      "sms": 4230582
-    },
     {
       "date": "2026-12-09",
       "emails": 5163809,
@@ -46,9 +40,15 @@
     },
     {
       "date": "2026-12-14",
-      "emails": 0,
-      "letters": 0,
-      "sms": 413984
+      "emails": 3958799,
+      "letters": 114761,
+      "sms": 4329387
+    },
+    {
+      "date": "2026-12-15",
+      "emails": 5004722,
+      "letters": 64349,
+      "sms": 3857867
     }
   ],
   "organisations_using_notify": [
@@ -861,7 +861,7 @@
       "organisation_name": "Byron Hall Vaccination Centre"
     },
     {
-      "count_of_live_services": 194,
+      "count_of_live_services": 195,
       "organisation_name": "Cabinet Office"
     },
     {
@@ -2689,7 +2689,7 @@
       "organisation_name": "Health Research Authority"
     },
     {
-      "count_of_live_services": 8,
+      "count_of_live_services": 9,
       "organisation_name": "Heartwood Learning Trust"
     },
     {
@@ -4313,7 +4313,7 @@
       "organisation_name": "Nottingham City Clinical Commissioning Group"
     },
     {
-      "count_of_live_services": 58,
+      "count_of_live_services": 59,
       "organisation_name": "Nottingham City Council"
     },
     {
@@ -4361,7 +4361,7 @@
       "organisation_name": "Oakwood Surgery"
     },
     {
-      "count_of_live_services": 71,
+      "count_of_live_services": 72,
       "organisation_name": "Office for National Statistics"
     },
     {
@@ -7187,10 +7187,6 @@
   ],
   "processing_time": [
     {
-      "date": "2026-12-08",
-      "percentage_under_10_seconds": 99.99753517447544
-    },
-    {
       "date": "2026-12-09",
       "percentage_under_10_seconds": 99.99855127638489
     },
@@ -7209,8 +7205,16 @@
     {
       "date": "2026-12-13",
       "percentage_under_10_seconds": 99.99974196354682
+    },
+    {
+      "date": "2026-12-14",
+      "percentage_under_10_seconds": 99.99885731908144
+    },
+    {
+      "date": "2026-12-15",
+      "percentage_under_10_seconds": 99.99849210492307
     }
   ],
-  "sms_notifications": 5877779514,
-  "total_notifications": 14172707447
+  "sms_notifications": 5885553154,
+  "total_notifications": 14189623718
 }
