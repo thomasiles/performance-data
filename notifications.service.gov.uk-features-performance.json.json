@@ -1,12 +1,12 @@
 {
   "average_percentage_under_10_seconds": 99.99870028381132,
   "count_of_live_services_and_organisations": {
-    "organisations": 1784,
-    "services": 13232
+    "organisations": 1785,
+    "services": 13244
   },
   "email_notifications": 8194914836,
   "letter_notifications": 109155728,
-  "live_service_count": 13232,
+  "live_service_count": 13244,
   "notifications_by_type": [
     {
       "date": "2026-12-09",
@@ -189,7 +189,7 @@
       "organisation_name": "Amery Hill School Academy Trust"
     },
     {
-      "count_of_live_services": 13,
+      "count_of_live_services": 14,
       "organisation_name": "Aneurin Bevan University Health Board"
     },
     {
@@ -553,7 +553,7 @@
       "organisation_name": "Blackburn College"
     },
     {
-      "count_of_live_services": 64,
+      "count_of_live_services": 65,
       "organisation_name": "Blackburn with Darwen Borough Council"
     },
     {
@@ -1613,7 +1613,7 @@
       "organisation_name": "Department for Culture, Media & Sport"
     },
     {
-      "count_of_live_services": 210,
+      "count_of_live_services": 211,
       "organisation_name": "Department for Education"
     },
     {
@@ -1621,7 +1621,7 @@
       "organisation_name": "Department for Energy Security & Net Zero"
     },
     {
-      "count_of_live_services": 91,
+      "count_of_live_services": 92,
       "organisation_name": "Department for Environment, Food and Rural Affairs"
     },
     {
@@ -2753,7 +2753,7 @@
       "organisation_name": "Hertfordshire Constabulary"
     },
     {
-      "count_of_live_services": 25,
+      "count_of_live_services": 26,
       "organisation_name": "Hertfordshire County Council"
     },
     {
@@ -3097,7 +3097,7 @@
       "organisation_name": "Kensington Group Practice"
     },
     {
-      "count_of_live_services": 16,
+      "count_of_live_services": 17,
       "organisation_name": "Kent and Medway NHS and Social Care Partnership Trust"
     },
     {
@@ -3785,7 +3785,7 @@
       "organisation_name": "Ministry of Defence"
     },
     {
-      "count_of_live_services": 86,
+      "count_of_live_services": 87,
       "organisation_name": "Ministry of Housing, Communities and Local Government"
     },
     {
@@ -4041,8 +4041,12 @@
       "organisation_name": "NHS North of England Commissioning Support Unit"
     },
     {
-      "count_of_live_services": 43,
+      "count_of_live_services": 44,
       "organisation_name": "NHS Notify"
+    },
+    {
+      "count_of_live_services": 1,
+      "organisation_name": "NHS Resolution"
     },
     {
       "count_of_live_services": 6,
@@ -4745,7 +4749,7 @@
       "organisation_name": "Public Sector Partnership Services Limited"
     },
     {
-      "count_of_live_services": 2,
+      "count_of_live_services": 3,
       "organisation_name": "Public Services Delivery Scotland"
     },
     {
@@ -4997,7 +5001,7 @@
       "organisation_name": "Royal Botanic Gardens, Kew"
     },
     {
-      "count_of_live_services": 10,
+      "count_of_live_services": 11,
       "organisation_name": "Royal Cornwall Hospitals NHS Trust"
     },
     {
@@ -6381,7 +6385,7 @@
       "organisation_name": "Torfaen County Borough Council"
     },
     {
-      "count_of_live_services": 2,
+      "count_of_live_services": 3,
       "organisation_name": "Torridge District Council"
     },
     {
