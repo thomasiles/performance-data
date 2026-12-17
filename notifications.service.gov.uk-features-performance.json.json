@@ -1,19 +1,13 @@
 {
-  "average_percentage_under_10_seconds": 99.99870028381132,
+  "average_percentage_under_10_seconds": 99.9987973352453,
   "count_of_live_services_and_organisations": {
     "organisations": 1785,
-    "services": 13244
+    "services": 13251
   },
-  "email_notifications": 8194914836,
-  "letter_notifications": 109155728,
-  "live_service_count": 13244,
+  "email_notifications": 8199734664,
+  "letter_notifications": 109221951,
+  "live_service_count": 13251,
   "notifications_by_type": [
-    {
-      "date": "2026-12-09",
-      "emails": 5163809,
-      "letters": 67300,
-      "sms": 4207871
-    },
     {
       "date": "2026-12-10",
       "emails": 4918643,
@@ -49,6 +43,12 @@
       "emails": 5004722,
       "letters": 64349,
       "sms": 3857867
+    },
+    {
+      "date": "2026-12-16",
+      "emails": 4819828,
+      "letters": 66223,
+      "sms": 3910259
     }
   ],
   "organisations_using_notify": [
@@ -993,7 +993,7 @@
       "organisation_name": "Care Quality Commission"
     },
     {
-      "count_of_live_services": 11,
+      "count_of_live_services": 12,
       "organisation_name": "Carmarthenshire County Council"
     },
     {
@@ -2317,7 +2317,7 @@
       "organisation_name": "GLF Schools"
     },
     {
-      "count_of_live_services": 4,
+      "count_of_live_services": 5,
       "organisation_name": "Gloucester City Council"
     },
     {
@@ -2873,7 +2873,7 @@
       "organisation_name": "Holyport College"
     },
     {
-      "count_of_live_services": 814,
+      "count_of_live_services": 815,
       "organisation_name": "Home Office"
     },
     {
@@ -3329,7 +3329,7 @@
       "organisation_name": "Leasowe Medical Practice"
     },
     {
-      "count_of_live_services": 60,
+      "count_of_live_services": 61,
       "organisation_name": "Leeds City Council"
     },
     {
@@ -3637,7 +3637,7 @@
       "organisation_name": "Medlock Vale Medical Practice"
     },
     {
-      "count_of_live_services": 17,
+      "count_of_live_services": 18,
       "organisation_name": "Medway Council"
     },
     {
@@ -3701,7 +3701,7 @@
       "organisation_name": "Merton Council"
     },
     {
-      "count_of_live_services": 4,
+      "count_of_live_services": 5,
       "organisation_name": "Met Office"
     },
     {
@@ -7129,7 +7129,7 @@
       "organisation_name": "Wrythe Green Surgery"
     },
     {
-      "count_of_live_services": 3,
+      "count_of_live_services": 4,
       "organisation_name": "Wychavon District Council"
     },
     {
@@ -7191,10 +7191,6 @@
   ],
   "processing_time": [
     {
-      "date": "2026-12-09",
-      "percentage_under_10_seconds": 99.99855127638489
-    },
-    {
       "date": "2026-12-10",
       "percentage_under_10_seconds": 99.99831396931349
     },
@@ -7217,8 +7213,12 @@
     {
       "date": "2026-12-15",
       "percentage_under_10_seconds": 99.99849210492307
+    },
+    {
+      "date": "2026-12-16",
+      "percentage_under_10_seconds": 99.99923063642277
     }
   ],
-  "sms_notifications": 5885553154,
-  "total_notifications": 14189623718
+  "sms_notifications": 5889463413,
+  "total_notifications": 14198420028
 }
