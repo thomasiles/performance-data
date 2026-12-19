@@ -1,19 +1,13 @@
 {
-  "average_percentage_under_10_seconds": 99.99895764694911,
+  "average_percentage_under_10_seconds": 99.99883919073157,
   "count_of_live_services_and_organisations": {
-    "organisations": 1785,
-    "services": 13260
+    "organisations": 1786,
+    "services": 13262
   },
-  "email_notifications": 8205241404,
-  "letter_notifications": 109306637,
-  "live_service_count": 13259,
+  "email_notifications": 8210709679,
+  "letter_notifications": 109366777,
+  "live_service_count": 13262,
   "notifications_by_type": [
-    {
-      "date": "2026-12-11",
-      "emails": 4297364,
-      "letters": 50469,
-      "sms": 3339767
-    },
     {
       "date": "2026-12-12",
       "emails": 2094126,
@@ -49,6 +43,12 @@
       "emails": 5506740,
       "letters": 84686,
       "sms": 3733457
+    },
+    {
+      "date": "2026-12-18",
+      "emails": 5468275,
+      "letters": 60140,
+      "sms": 3249021
     }
   ],
   "organisations_using_notify": [
@@ -861,7 +861,7 @@
       "organisation_name": "Byron Hall Vaccination Centre"
     },
     {
-      "count_of_live_services": 195,
+      "count_of_live_services": 194,
       "organisation_name": "Cabinet Office"
     },
     {
@@ -1629,7 +1629,7 @@
       "organisation_name": "Department for Infrastructure (Northern Ireland)"
     },
     {
-      "count_of_live_services": 143,
+      "count_of_live_services": 144,
       "organisation_name": "Department for Science, Innovation & Technology"
     },
     {
@@ -2753,7 +2753,7 @@
       "organisation_name": "Hertfordshire Constabulary"
     },
     {
-      "count_of_live_services": 23,
+      "count_of_live_services": 22,
       "organisation_name": "Hertfordshire County Council"
     },
     {
@@ -4313,7 +4313,7 @@
       "organisation_name": "Notley High School & Braintree Sixth Form"
     },
     {
-      "count_of_live_services": 1,
+      "count_of_live_services": 2,
       "organisation_name": "Nottingham City Clinical Commissioning Group"
     },
     {
@@ -4375,6 +4375,10 @@
     {
       "count_of_live_services": 1,
       "organisation_name": "Office for Students"
+    },
+    {
+      "count_of_live_services": 1,
+      "organisation_name": "Office for the Prime Minister and Cabinet"
     },
     {
       "count_of_live_services": 4,
@@ -5001,7 +5005,7 @@
       "organisation_name": "Royal Botanic Gardens, Kew"
     },
     {
-      "count_of_live_services": 12,
+      "count_of_live_services": 13,
       "organisation_name": "Royal Cornwall Hospitals NHS Trust"
     },
     {
@@ -5557,7 +5561,7 @@
       "organisation_name": "Springmead Surgery"
     },
     {
-      "count_of_live_services": 7,
+      "count_of_live_services": 8,
       "organisation_name": "St Albans District Council"
     },
     {
@@ -7191,10 +7195,6 @@
   ],
   "processing_time": [
     {
-      "date": "2026-12-11",
-      "percentage_under_10_seconds": 99.9991068752441
-    },
-    {
       "date": "2026-12-12",
       "percentage_under_10_seconds": 99.99783847818541
     },
@@ -7217,8 +7217,12 @@
     {
       "date": "2026-12-17",
       "percentage_under_10_seconds": 99.99943615124013
+    },
+    {
+      "date": "2026-12-18",
+      "percentage_under_10_seconds": 99.99827768172132
     }
   ],
-  "sms_notifications": 5893196870,
-  "total_notifications": 14207744911
+  "sms_notifications": 5896445891,
+  "total_notifications": 14216522347
 }
