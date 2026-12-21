@@ -1,19 +1,13 @@
 {
-  "average_percentage_under_10_seconds": 99.99843925217213,
+  "average_percentage_under_10_seconds": 99.99845359964195,
   "count_of_live_services_and_organisations": {
     "organisations": 1786,
-    "services": 13262
+    "services": 13268
   },
-  "email_notifications": 8212865346,
-  "letter_notifications": 109381993,
-  "live_service_count": 13262,
+  "email_notifications": 8214129023,
+  "letter_notifications": 109394775,
+  "live_service_count": 13268,
   "notifications_by_type": [
-    {
-      "date": "2026-12-13",
-      "emails": 1294242,
-      "letters": 4229,
-      "sms": 1472278
-    },
     {
       "date": "2026-12-14",
       "emails": 3958799,
@@ -49,6 +43,12 @@
       "emails": 2155667,
       "letters": 15216,
       "sms": 1191619
+    },
+    {
+      "date": "2026-12-20",
+      "emails": 1263677,
+      "letters": 12782,
+      "sms": 1318683
     }
   ],
   "organisations_using_notify": [
@@ -2753,7 +2753,7 @@
       "organisation_name": "Hertfordshire Constabulary"
     },
     {
-      "count_of_live_services": 22,
+      "count_of_live_services": 21,
       "organisation_name": "Hertfordshire County Council"
     },
     {
@@ -2873,7 +2873,7 @@
       "organisation_name": "Holyport College"
     },
     {
-      "count_of_live_services": 816,
+      "count_of_live_services": 817,
       "organisation_name": "Home Office"
     },
     {
@@ -3441,7 +3441,7 @@
       "organisation_name": "London Ambulance Service NHS Trust"
     },
     {
-      "count_of_live_services": 32,
+      "count_of_live_services": 33,
       "organisation_name": "London Borough of Hillingdon"
     },
     {
@@ -4509,7 +4509,7 @@
       "organisation_name": "Oxford Street Development Corporation"
     },
     {
-      "count_of_live_services": 9,
+      "count_of_live_services": 10,
       "organisation_name": "Oxford University Hospitals NHS Foundation Trust"
     },
     {
@@ -5997,7 +5997,7 @@
       "organisation_name": "Tenacitas Trust"
     },
     {
-      "count_of_live_services": 16,
+      "count_of_live_services": 17,
       "organisation_name": "Tendring District Council"
     },
     {
@@ -6477,7 +6477,7 @@
       "organisation_name": "UK Government Investments"
     },
     {
-      "count_of_live_services": 83,
+      "count_of_live_services": 84,
       "organisation_name": "UK Health Security Agency"
     },
     {
@@ -6725,7 +6725,7 @@
       "organisation_name": "Watford Borough Council"
     },
     {
-      "count_of_live_services": 2,
+      "count_of_live_services": 4,
       "organisation_name": "Waverley Borough Council"
     },
     {
@@ -7195,10 +7195,6 @@
   ],
   "processing_time": [
     {
-      "date": "2026-12-13",
-      "percentage_under_10_seconds": 99.99974196354682
-    },
-    {
       "date": "2026-12-14",
       "percentage_under_10_seconds": 99.99885731908144
     },
@@ -7221,8 +7217,12 @@
     {
       "date": "2026-12-19",
       "percentage_under_10_seconds": 99.99503890826942
+    },
+    {
+      "date": "2026-12-20",
+      "percentage_under_10_seconds": 99.99984239583547
     }
   ],
-  "sms_notifications": 5897637510,
-  "total_notifications": 14219884849
+  "sms_notifications": 5898956193,
+  "total_notifications": 14222479991
 }
