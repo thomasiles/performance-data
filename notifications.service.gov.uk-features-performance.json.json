@@ -1,19 +1,13 @@
 {
-  "average_percentage_under_10_seconds": 99.99849596168566,
+  "average_percentage_under_10_seconds": 99.99867246679649,
   "count_of_live_services_and_organisations": {
     "organisations": 1786,
     "services": 13278
   },
-  "email_notifications": 8227136548,
-  "letter_notifications": 109701840,
+  "email_notifications": 8228250341,
+  "letter_notifications": 109708587,
   "live_service_count": 13278,
   "notifications_by_type": [
-    {
-      "date": "2026-12-18",
-      "emails": 5468275,
-      "letters": 60140,
-      "sms": 3249021
-    },
     {
       "date": "2026-12-19",
       "emails": 2155667,
@@ -49,6 +43,12 @@
       "emails": 2422911,
       "letters": 52806,
       "sms": 1535928
+    },
+    {
+      "date": "2026-12-25",
+      "emails": 1113793,
+      "letters": 6747,
+      "sms": 767319
     }
   ],
   "organisations_using_notify": [
@@ -7195,10 +7195,6 @@
   ],
   "processing_time": [
     {
-      "date": "2026-12-18",
-      "percentage_under_10_seconds": 99.99827768172132
-    },
-    {
       "date": "2026-12-19",
       "percentage_under_10_seconds": 99.99503890826942
     },
@@ -7221,8 +7217,12 @@
     {
       "date": "2026-12-24",
       "percentage_under_10_seconds": 99.99928825865932
+    },
+    {
+      "date": "2026-12-25",
+      "percentage_under_10_seconds": 99.99951321749712
     }
   ],
-  "sms_notifications": 5909700050,
-  "total_notifications": 14246538438
+  "sms_notifications": 5910467369,
+  "total_notifications": 14248426297
 }
