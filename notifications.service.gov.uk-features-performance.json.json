@@ -1,19 +1,13 @@
 {
-  "average_percentage_under_10_seconds": 99.99911419168113,
+  "average_percentage_under_10_seconds": 99.99926236277892,
   "count_of_live_services_and_organisations": {
     "organisations": 1786,
     "services": 13278
   },
-  "email_notifications": 8230424014,
-  "letter_notifications": 109714817,
+  "email_notifications": 8231895578,
+  "letter_notifications": 109763061,
   "live_service_count": 13278,
   "notifications_by_type": [
-    {
-      "date": "2026-12-21",
-      "emails": 3571700,
-      "letters": 83358,
-      "sms": 3612367
-    },
     {
       "date": "2026-12-22",
       "emails": 3975197,
@@ -49,6 +43,12 @@
       "emails": 1018010,
       "letters": 3156,
       "sms": 1017228
+    },
+    {
+      "date": "2026-12-28",
+      "emails": 1471564,
+      "letters": 48244,
+      "sms": 1785898
     }
   ],
   "organisations_using_notify": [
@@ -3781,7 +3781,7 @@
       "organisation_name": "Milton Keynes University Hospital NHS Foundation Trust"
     },
     {
-      "count_of_live_services": 1242,
+      "count_of_live_services": 1241,
       "organisation_name": "Ministry of Defence"
     },
     {
@@ -3789,7 +3789,7 @@
       "organisation_name": "Ministry of Housing, Communities and Local Government"
     },
     {
-      "count_of_live_services": 395,
+      "count_of_live_services": 396,
       "organisation_name": "Ministry of Justice"
     },
     {
@@ -7195,10 +7195,6 @@
   ],
   "processing_time": [
     {
-      "date": "2026-12-21",
-      "percentage_under_10_seconds": 99.99867805166204
-    },
-    {
       "date": "2026-12-22",
       "percentage_under_10_seconds": 99.9989294713081
     },
@@ -7221,8 +7217,12 @@
     {
       "date": "2026-12-27",
       "percentage_under_10_seconds": 100.0
+    },
+    {
+      "date": "2026-12-28",
+      "percentage_under_10_seconds": 99.99971524934665
     }
   ],
-  "sms_notifications": 5912332814,
-  "total_notifications": 14252471645
+  "sms_notifications": 5914118712,
+  "total_notifications": 14255777351
 }
